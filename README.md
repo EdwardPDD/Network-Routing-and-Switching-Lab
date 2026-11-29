@@ -5,6 +5,9 @@
 For this project, I created a small-scale enterprise network using Cisco Packet Tracer to build on my previous experience working with Cisco routers and switches. The goal was to configure a network with multiple departments, separate their traffic using VLANs, establish communication between different networks, and eventually provide connectivity to a simulated Internet Service Provider (ISP). I wanted to use this lab to get more comfortable working with Cisco IOS commands, better understand how Layer 2 and Layer 3 devices work together, and improve my network troubleshooting skills.
 
 Project Status: In Progress
+## Network Topology
+
+![Network Topology](Screenshots/Network_topology.png)
 
 ## Tools and Technologies
 
